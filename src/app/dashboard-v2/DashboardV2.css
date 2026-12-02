@@ -979,3 +979,102 @@
     transition: none;
   }
 }
+
+/* Minimal visual pass: retain the palette and simplify surfaces. */
+.dashboard-v2-page::before,
+.dashboard-v2-hero::before,
+.card-decor {
+  display: none;
+}
+
+.dashboard-v2-header {
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+}
+
+.logo-mark {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.user-avatar {
+  background: var(--accent);
+}
+
+.dashboard-v2-hero,
+.focus-timer-v2,
+.card,
+.modal-panel {
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.card:hover {
+  box-shadow: none;
+  border-color: var(--color-border);
+}
+
+.hero-cta,
+.action-btn,
+.view-all-btn,
+.secondary-btn,
+.btn-primary,
+.btn-secondary,
+.duration-btn,
+.modal-close,
+.page-btn,
+.habit-item,
+.activity-item,
+.insight-block {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.hero-cta:hover:not(:disabled),
+.insight-block:hover {
+  box-shadow: none;
+  transform: none;
+}
+
+.activity-item {
+  padding: 12px 0;
+  border-width: 0 0 1px;
+  background: transparent;
+}
+
+.activity-icon-wrapper {
+  border-radius: 8px;
+}
+
+.habit-item {
+  background: transparent;
+}
+
+.duration-btn.selected {
+  box-shadow: none;
+}
+
+.dashboard-v2-page .primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-v2-page .primary-btn:hover {
+  filter: brightness(1.06);
+}
+
+.dashboard-v2-page .primary-btn:focus-visible {
+  outline: 2px solid var(--color-accent-light);
+  outline-offset: 2px;
+}

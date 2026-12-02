@@ -1052,3 +1052,93 @@ body { background: var(--page-bg); color: var(--page-text); }
   padding: 40px;
   color: var(--muted-text);
 }
+
+/* Minimal visual pass: keep the current theme colors, reduce decoration. */
+.top-header {
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.menu-toggle,
+.onboarding-signout,
+.onboarding-submit,
+.settings-toggle,
+.primary-button,
+.secondary-button,
+.register-actions button,
+.ghost-button,
+.task-item,
+.habit-item,
+.task-form input,
+.task-form textarea,
+.task-form select,
+.form-grid input,
+.modal-panel,
+.dashboard-card,
+.onboarding-panel,
+.register-panel {
+  border-radius: 8px;
+}
+
+.dashboard-card,
+.onboarding-panel,
+.register-panel,
+.modal-panel {
+  box-shadow: none;
+}
+
+.menu-dropdown {
+  border-radius: 0 0 8px 8px;
+  box-shadow: none;
+}
+
+.hero {
+  padding: clamp(96px, 17vh, 176px) 24px;
+}
+
+.site-title {
+  color: var(--color-white);
+  background: none;
+  -webkit-text-stroke: 0;
+  -webkit-text-fill-color: currentColor;
+  font-weight: 600;
+  letter-spacing: -0.065em;
+}
+
+.floating-word {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  backdrop-filter: none;
+  box-shadow: none;
+  font-weight: 500;
+}
+
+.site-footer {
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.form-grid input:focus,
+.task-form input:focus,
+.task-form textarea:focus,
+.task-form select:focus {
+  box-shadow: none;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.register-actions button,
+.onboarding-submit,
+.primary-button,
+.habit-add-form button,
+.profile-action,
+.task-form-cancel {
+  box-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: clamp(84px, 16vh, 132px) 20px;
+  }
+}
